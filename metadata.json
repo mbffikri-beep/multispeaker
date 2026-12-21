@@ -1,0 +1,8 @@
+{
+  "name": "Remix Gemini Multi-Speaker TTS Studio",
+  "description": "A web application to generate multi-speaker audio from a script using a Gemini Text-to-Speech API. Users can define speakers, assign distinct voices, write dialogue, and generate a single, merged audio file for download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

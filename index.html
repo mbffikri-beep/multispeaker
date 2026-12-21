@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini Multi-Speaker TTS Studio</title>
+  <meta name="description" content="A web application to generate multi-speaker audio from a script using a Gemini Text-to-Speech API. Users can define speakers, assign distinct voices, write dialogue, and generate a single, merged audio file for download.">
+  <meta property="og:title" content="Gemini Multi-Speaker TTS Studio">
+  <meta property="og:description" content="A web application to generate multi-speaker audio from a script using a Gemini Text-to-Speech API. Users can define speakers, assign distinct voices, write dialogue, and generate a single, merged audio file for download.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gray': {
+              800: '#1F2937',
+              900: '#111827',
+            },
+          }
+        }
+      }
+    }
+  </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gray-900 text-white antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
